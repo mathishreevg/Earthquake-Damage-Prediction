@@ -62,7 +62,7 @@ To develop a predictive model that classifies earthquake-induced building damage
 
 ### Model Performance Comparison
 
-![Model Performance](model_performance_comparison.png)
+![Model Performance](model_performance_comparison.png) 
 
 ### Confusion Matrix
 
