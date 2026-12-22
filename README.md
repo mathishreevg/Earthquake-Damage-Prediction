@@ -58,7 +58,15 @@ To develop a predictive model that classifies earthquake-induced building damage
 ## Project Structure
 - `EquakeDamagePred_proj_completed.ipynb`: Complete project notebook.
 
+## Model Evaluation
+
+### Model Performance Comparison
+
+![Model Performance](model_performance_comparison.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](random_forest_confusion_matrix.png)
 ## Conclusion
 The Random Forest model achieved 71.70% test accuracy and a macro ROC-AUC score of 0.8435. The project demonstrates how Machine Learning can support building damage assessment and earthquake risk analysis.
-
 **Note:** Model predictions are intended to support risk assessment and should not replace professional structural engineering inspections.
